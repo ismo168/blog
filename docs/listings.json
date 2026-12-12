@@ -6,15 +6,13 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/01_regression_lineaire/index.html",
-      "/posts/paper_2/index.html"
+      "/posts/01_paper/index.html"
     ]
   },
   {
     "listing": "/posts/posts.html",
     "items": [
-      "/posts/01_regression_lineaire/index.html",
-      "/posts/paper_2/index.html"
+      "/posts/01_paper/index.html"
     ]
   }
 ]

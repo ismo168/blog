@@ -1,0 +1,15 @@
+{
+  "hash": "fc45fb68d739ba789b3dacab2589bb6b",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"La regression linéaire sous R\"\nsubtitle: \"Application avec divers langage de programmation\"\nauthor: \n  - \"Ismaila O.\"\ndate: 2026-12-12\ncategories:\n  - Events\n  - Communities\n  - tidyverse\n  - RStudio\n  - R Packages\ntoc: true  \nimage: \"linear_regression_featured_image.png\"\n---\n\n\n## ",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
