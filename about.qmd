@@ -1,7 +1,6 @@
 ---
 about:
   template: broadside
-  image: Boukary.png
 comments: false
 nav: false
 ---
