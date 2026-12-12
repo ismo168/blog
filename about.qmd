@@ -1,6 +1,7 @@
 ---
 about:
   template: broadside
+  image: Ismaila_photo.png
 comments: false
 nav: false
 ---
