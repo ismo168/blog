@@ -12,6 +12,7 @@ categories:
   - R Packages
 toc: true  
 image: "linear_regression_featured_image.png"
+draft: true
 ---
 
 ```{r setup, include=FALSE}

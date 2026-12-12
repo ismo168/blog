@@ -2,13 +2,14 @@
 title: "La regression linéaire sous R"
 subtitle: "Application avec divers langage de programmation"
 author: 
-  - "Boukary O."
-date: 2025-01-01
+  - "Ismaila O."
+date: 2026-12-12
 categories:
   - Events
   - Communities
   - tidyverse
   - RStudio
+  - R Packages
 toc: true  
 image: "linear_regression_featured_image.png"
 ---
@@ -16,5 +17,4 @@ image: "linear_regression_featured_image.png"
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
 ```
-
-## Publication
+## 
