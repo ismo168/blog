@@ -10,14 +10,6 @@ I am a digital health researcher and digital project manager working in health i
 My experience includes designing clinical decision support systems (CDSS), supporting interoperability between health information systems, and coordinating digital health projects from concept to implementation. I combine research, technical development, and strategic coordination to support digital transformation and equitable access to quality health services
 <hr>
 
-## Formation
-
-**Université Paris Nanterre & Université Paris Saclay** \| France <br/> Master en modélisation prospective \| Sept 2016 - Juin 2017
-
-**INSEA** \| Rabat, Maroc <br/> Ingénieur statisticien-économiste \| Sept 2012 - Juil 2015
-
-**Université Ibn Tofail** \| Kenitra, Maroc <br/> DEUG en mathématiques \| Sept 2010 - Juil 2012
-
 ## Education
 **University of Bordeaux** \| Bordeaux, France <br/> PhD in Computing and Health \| 2020 - Feb 2024
 Topic: Mobile technologies and AI to improve access to health information in underserved populations.
