@@ -1,0 +1,4 @@
+Déposez ici les PDF de vos publications (ex: ouedraogo-2025-ivr-malaria.pdf).
+Puis, dans content/publications.js, ajoutez à la publication :
+    pdf: "files/publications/ouedraogo-2025-ivr-malaria.pdf"
+Un lien "PDF" apparaîtra automatiquement (respectez le droit d'auteur de l'éditeur).
